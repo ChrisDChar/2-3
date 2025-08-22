@@ -1,0 +1,14 @@
+.global__network{
+    text-align: center;
+}
+
+.global__network h1{
+    margin-top: 150px;
+    margin-bottom: 20px;
+    color: #0B132A;
+}
+
+.global__network p{
+    margin-bottom: 155px;
+    color: #4F5665;
+}

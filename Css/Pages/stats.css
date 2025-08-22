@@ -1,0 +1,47 @@
+.stats {
+    padding: 50px 0;
+    margin-left: 150px;
+    margin-right: 150px;
+}
+
+.stats__content {
+    max-width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+}
+
+.stat__item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.stat__icon {
+    width: 55px;
+    height: 55px;
+    background: #ffecec;
+    border-radius: 70px;
+}
+
+.stat__info h3 {
+    color: #0B132A;
+    width: 49px;
+    height: 30px;
+    font-weight: 700;
+    font-size: 25px;
+    line-height: 30px;
+    letter-spacing: 0%;
+}
+
+.stat__info p {
+    width: 53px;
+    height: 30px;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    color: #4F5665;
+}
